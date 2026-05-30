@@ -1,0 +1,111 @@
+-- Seed the Improve gaming peripherals catalog
+insert into public.products (slug, name, category, price, old_price, description, short_description, image_url, specs, features, in_stock, is_featured, is_new, rating)
+values
+-- Mice
+('nebula-pro-wireless', 'Nebula Pro Wireless', 'mice', 149.00, 179.00,
+  'Sub-55g ultralight wireless gaming mouse with a 32,000 DPI optical sensor and 8K polling. Engineered for esports professionals who demand absolute precision.',
+  'Ultralight 54g wireless mouse with 32K DPI sensor',
+  '/products/mouse-nebula-pro.jpg',
+  '{"weight":"54g","dpi":"32000","polling":"8000Hz","battery":"90h","sensor":"PixArt PAW3950","connection":"2.4GHz / Bluetooth / USB-C"}'::jsonb,
+  array['Symmetric ambidextrous shape','PTFE glide skates','Hot-swap side buttons','Onboard memory'],
+  true, true, true, 4.9),
+
+('orbit-mini', 'Orbit Mini', 'mice', 89.00, null,
+  'Compact wireless mouse designed for claw and fingertip grips. Low latency and a 26,000 DPI sensor deliver responsive control in a 48g shell.',
+  'Ultralight compact wireless mouse',
+  '/products/mouse-orbit-mini.jpg',
+  '{"weight":"48g","dpi":"26000","polling":"4000Hz","battery":"70h","sensor":"PixArt PAW3395","connection":"2.4GHz / USB-C"}'::jsonb,
+  array['Small hand ergonomics','Low click latency','Optical switches','Rechargeable battery'],
+  true, true, false, 4.7),
+
+('pulsar-x2', 'Pulsar X2', 'mice', 69.00, 89.00,
+  'Wired esports mouse with a minimalist symmetric shell and a responsive 1ms USB report rate. Perfect entry into competitive gaming.',
+  'Entry-level wired esports mouse',
+  '/products/mouse-pulsar-x2.jpg',
+  '{"weight":"62g","dpi":"19000","polling":"1000Hz","battery":"wired","sensor":"PixArt PAW3370","connection":"USB-C"}'::jsonb,
+  array['Paracord-style cable','Symmetric shape','Onboard DPI presets'],
+  true, false, false, 4.6),
+
+-- Keyboards
+('quasar-75-hall-effect', 'Quasar 75 Hall Effect', 'keyboards', 199.00, 229.00,
+  'A 75% hall-effect keyboard with per-key adjustable actuation from 0.1mm to 4.0mm. Rapid Trigger and SOCD let you react faster than ever.',
+  '75% hall effect keyboard with Rapid Trigger',
+  '/products/keyboard-quasar-75.jpg',
+  '{"layout":"75%","switches":"Hall Effect magnetic","actuation":"0.1 - 4.0mm","polling":"8000Hz","connection":"USB-C","build":"Aluminum top, gasket mount"}'::jsonb,
+  array['Rapid Trigger','Snap Tap / SOCD','Per-key RGB','PBT doubleshot keycaps','Hot-swap ready'],
+  true, true, true, 4.9),
+
+('void-65-wireless', 'Void 65 Wireless', 'keyboards', 159.00, null,
+  'Compact 65% tri-mode mechanical keyboard with premium foams and lubed linear switches. Studio-grade typing on the go.',
+  '65% wireless mechanical keyboard',
+  '/products/keyboard-void-65.jpg',
+  '{"layout":"65%","switches":"Pre-lubed linear","polling":"1000Hz","connection":"2.4GHz / BT5.3 / USB-C","battery":"4000mAh"}'::jsonb,
+  array['Gasket mount','Silicone foam layers','South-facing RGB','Multi-device pairing'],
+  true, true, false, 4.8),
+
+('comet-tkl', 'Comet TKL', 'keyboards', 119.00, 139.00,
+  'Tenkeyless wired mechanical keyboard with smooth tactile switches and a durable aluminum top plate. Built for long competitive sessions.',
+  'Tenkeyless wired mechanical keyboard',
+  '/products/keyboard-comet-tkl.jpg',
+  '{"layout":"TKL","switches":"Tactile","polling":"1000Hz","connection":"USB-C"}'::jsonb,
+  array['Aluminum top plate','Per-key RGB','N-key rollover','Detachable cable'],
+  true, false, false, 4.5),
+
+-- Mousepads
+('stargazer-xl', 'Stargazer XL', 'mousepads', 39.00, null,
+  'Extra-large soft mousepad with a cosmic print, low-friction surface and stitched edges. Covers your full desk setup.',
+  'Oversized cosmic desk mat',
+  '/products/mousepad-stargazer-xl.jpg',
+  '{"size":"900 x 400 x 4mm","surface":"Control cloth","base":"Natural rubber","edges":"Stitched"}'::jsonb,
+  array['Water resistant','Anti-slip base','Machine washable'],
+  true, true, false, 4.8),
+
+('glide-control', 'Glide Control', 'mousepads', 29.00, null,
+  'Medium control-focused mousepad engineered to pair with ultralight mice. Consistent stopping power for precise flicks.',
+  'Control cloth mousepad',
+  '/products/mousepad-glide-control.jpg',
+  '{"size":"480 x 400 x 4mm","surface":"Hybrid control","base":"Rubber","edges":"Heat-sealed"}'::jsonb,
+  array['Consistent glide','Anti-fray edges','Roll-up packaging'],
+  true, false, false, 4.6),
+
+('glass-nova', 'Glass Nova', 'mousepads', 59.00, 79.00,
+  'Tempered glass mousepad with a micro-etched surface. Ultra-fast, zero-wear, and effortless to clean.',
+  'Tempered glass gaming mousepad',
+  '/products/mousepad-glass-nova.jpg',
+  '{"size":"500 x 400 x 4mm","surface":"Micro-etched glass","base":"Silicone","edges":"Polished"}'::jsonb,
+  array['Glass-smooth speed','Zero surface wear','Silicone anti-slip'],
+  true, true, true, 4.7),
+
+-- Headsets
+('echo-wireless', 'Echo Wireless', 'headsets', 179.00, 199.00,
+  'Low-latency 2.4GHz wireless gaming headset with 50mm drivers, a detachable broadcast-grade mic and memory foam cushions.',
+  'Wireless gaming headset with broadcast mic',
+  '/products/headset-echo.jpg',
+  '{"drivers":"50mm","frequency":"20Hz - 40kHz","battery":"40h","connection":"2.4GHz / BT / USB-C / 3.5mm","mic":"Detachable cardioid"}'::jsonb,
+  array['Low-latency 2.4GHz','Multi-platform','Memory foam','Surround audio'],
+  true, true, true, 4.7),
+
+('solace-studio', 'Solace Studio', 'headsets', 119.00, null,
+  'Wired closed-back gaming headset tuned for clarity. Lightweight frame with plush earpads for all-day comfort.',
+  'Wired closed-back gaming headset',
+  '/products/headset-solace.jpg',
+  '{"drivers":"40mm","frequency":"15Hz - 25kHz","connection":"3.5mm","mic":"Boom"}'::jsonb,
+  array['Closed-back design','Lightweight frame','Detachable cable'],
+  true, false, false, 4.4),
+
+-- Accessories / Extras
+('flux-usb-c-cable', 'Flux USB-C Cable', 'accessories', 19.00, null,
+  'Premium paracord USB-C cable with gold-plated connectors. Flexible, tangle-free and built to last.',
+  'Paracord USB-C gaming cable',
+  '/products/accessory-flux-cable.jpg',
+  '{"length":"1.8m","connector":"USB-C to USB-A","shielding":"Paracord"}'::jsonb,
+  array['Tangle-free','Gold-plated','Braided'],
+  true, false, false, 4.6),
+
+('skates-nebula-pro', 'Ceramic Skates for Nebula Pro', 'accessories', 14.00, null,
+  'Replacement 100% ceramic skates for the Nebula Pro Wireless. Faster, longer lasting, and more consistent than PTFE.',
+  'Ceramic mouse feet',
+  '/products/accessory-skates.jpg',
+  '{"material":"Ceramic","compatibility":"Nebula Pro Wireless"}'::jsonb,
+  array['Ceramic glide','Low friction','Long life'],
+  true, false, true, 4.8);
